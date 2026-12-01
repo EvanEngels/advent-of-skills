@@ -1,14 +1,37 @@
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
+import { createServer } from 'node:net';
 import { join } from 'node:path';
 import { after, before, describe, test } from 'node:test';
 
 const SOLUTION_DIR = process.env.SOLUTION_DIR;
-const PORT = 4173;
-const BASE = `http://127.0.0.1:${PORT}`;
+let PORT;
+let BASE;
 let server;
 let serverOutput = '';
+
+// A port nobody else is using, so the tests can only ever reach the solution's own server.
+function freePort() {
+  return new Promise((resolve, reject) => {
+    const probe = createServer();
+    probe.unref();
+    probe.on('error', reject);
+    probe.listen(0, '127.0.0.1', () => {
+      const { port } = probe.address();
+      probe.close(() => resolve(port));
+    });
+  });
+}
+
+// Never leave the solution's server running, even if the test runner is interrupted.
+process.on('exit', () => server?.kill('SIGKILL'));
+for (const signal of ['SIGINT', 'SIGTERM', 'SIGHUP']) {
+  process.on(signal, () => {
+    server?.kill('SIGKILL');
+    process.exit(1);
+  });
+}
 
 async function waitForServer(timeoutMs = 5000) {
   const deadline = Date.now() + timeoutMs;
@@ -21,7 +44,10 @@ async function waitForServer(timeoutMs = 5000) {
       await new Promise((r) => setTimeout(r, 100));
     }
   }
-  throw new Error(`Le serveur n'a pas démarré sur le port ${PORT}.\n--- sortie du serveur ---\n${serverOutput}`);
+  throw new Error(
+    `Le serveur n'a pas répondu sur le port ${PORT}, celui passé dans la variable d'environnement PORT.\n` +
+      `--- sortie du serveur ---\n${serverOutput || '(rien)'}`,
+  );
 }
 
 const get = (path, init = {}) => fetch(`${BASE}${path}`, { signal: AbortSignal.timeout(2000), ...init });
@@ -31,6 +57,8 @@ describe('Jour 01 — serveur HTTP sans framework', () => {
     assert.ok(SOLUTION_DIR, 'SOLUTION_DIR manquant');
     const entry = join(SOLUTION_DIR, 'server.js');
     assert.ok(existsSync(entry), 'server.js introuvable dans ton dossier');
+    PORT = await freePort();
+    BASE = `http://127.0.0.1:${PORT}`;
     server = spawn(process.execPath, [entry], {
       cwd: SOLUTION_DIR,
       env: { PATH: process.env.PATH, PORT: String(PORT) },
