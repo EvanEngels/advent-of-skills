@@ -1,0 +1,78 @@
+# 🎄 Advent of Skills 2026
+
+**24 jours, 24 compétences concrètes, codées à la main.**
+
+Aujourd'hui, tout le monde code avec l'IA. C'est très bien, mais certaines bases s'oublient : démarrer un serveur sans framework, écrire un Dockerfile, faire une requête SQL propre, lire un code HTTP, écrire trois lignes de Bash…
+
+Le principe : **un exercice court par jour, du 1er au 24 décembre**. Chacun donne un skill réel, que tu peux ensuite mettre sur ton CV ou ton profil LinkedIn. Pas besoin de 3 ans de Docker pour savoir faire un Dockerfile : quand tu l'as fait une fois pour de vrai, tu sais le refaire.
+
+- ⏱️ 20 à 45 minutes par jour
+- 🔓 Une case se débloque chaque matin vers 6 h (heure de Paris)
+- 🧪 Chaque jour a des tests automatiques : tu sais tout de suite si c'est réussi
+- 🏆 XP, rangs, badges et leaderboard public
+- ✋ **Sans IA pour écrire la solution.** La doc officielle est autorisée (et recommandée). C'est sur l'honneur, et c'est tout l'intérêt.
+
+## 📅 Le calendrier
+
+<!-- CALENDAR:START -->
+| | | | | | |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| [**01**<br>Node.js<br>⭐](days/day-01) | 🔒<br>**02** | 🔒<br>**03** | 🔒<br>**04** | 🔒<br>**05** | 🔒<br>**06** |
+| 🔒<br>**07** | 🔒<br>**08** | 🔒<br>**09** | 🔒<br>**10** | 🔒<br>**11** | 🔒<br>**12** |
+| 🔒<br>**13** | 🔒<br>**14** | 🔒<br>**15** | 🔒<br>**16** | 🔒<br>**17** | 🔒<br>**18** |
+| 🔒<br>**19** | 🔒<br>**20** | 🔒<br>**21** | 🔒<br>**22** | 🔒<br>**23** | 🔒<br>**24** |
+<!-- CALENDAR:END -->
+
+## 🚀 Participer
+
+1. **Fork** ce repo.
+2. Crée ton dossier : `solutions/day-01/<ton-pseudo-github>/` (le nom doit être exactement ton login GitHub).
+3. Code ta solution en suivant l'énoncé du jour (`days/day-01/README.md`).
+4. Vérifie-la en local :
+   ```bash
+   ./scripts/check.sh 1 <ton-pseudo-github>
+   ```
+5. Ouvre une **Pull Request** vers `main` : une PR par jour, qui ne touche que ton dossier.
+6. La CI relance les tests. Si c'est vert et que la PR est mergée, tu gagnes ton XP et tu apparais dans le leaderboard.
+
+Tu préfères faire les exercices dans ton coin, sans PR ? C'est possible aussi, les tests tournent en local de la même façon.
+
+Le détail des règles est dans [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 🎮 XP, rangs et badges
+
+| Difficulté | XP |
+|---|---|
+| ⭐ Facile | 100 |
+| ⭐⭐ Moyen | 150 |
+| ⭐⭐⭐ Costaud | 200 |
+
+**Bonus**
+
+- 🥇 **First Blood** : +50 XP pour la première solution mergée du jour.
+
+**Rangs**
+
+| Rang | XP minimum |
+|---|---|
+| 🌱 Newbie | 0 |
+| 🧑‍💻 Junior | 300 |
+| 🛠️ Confirmé | 800 |
+| 🚀 Senior | 1 500 |
+| 🧙 Wizard | 2 500 |
+
+**Badges**
+
+- 🗓️ **Semaine 1/2/3** : tous les jours de la semaine réussis
+- 🌍 **Polyglotte** : 5 technos différentes réussies
+- 🎄 **Calendrier complet** : les 24 jours réussis
+
+## 🏆 Leaderboard
+
+<!-- LEADERBOARD:START -->
+_Personne pour l’instant. Sois le premier à ouvrir une PR !_
+<!-- LEADERBOARD:END -->
+
+## 📜 Licence
+
+Code sous licence [MIT](LICENSE). Énoncés des exercices (`days/*/README.md`) sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).

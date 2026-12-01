@@ -1,0 +1,65 @@
+name: Check solution
+
+on:
+  pull_request:
+    branches: [main]
+
+# Fork PRs get a read-only token and no secrets. Keep it that way: never switch to pull_request_target.
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  guard:
+    name: PR rules
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      day: ${{ steps.guard.outputs.day }}
+      dir: ${{ steps.guard.outputs.dir }}
+    steps:
+      # Scripts and day definitions always come from the base branch, never from the PR.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch the PR commits (as data only)
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: git fetch --no-tags origin "refs/pull/${PR_NUMBER}/head"
+      - id: guard
+        name: Check PR rules
+        env:
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: bash scripts/guard-pr.sh
+
+  check:
+    name: Tests du jour
+    needs: guard
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - name: Bring in the solution folder only
+        env:
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          DIR: ${{ needs.guard.outputs.dir }}
+        run: |
+          git fetch --no-tags --depth=1 origin "refs/pull/${PR_NUMBER}/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved, re-run the check."; exit 1; }
+          git checkout FETCH_HEAD -- "$DIR"
+      - name: Run the day's tests
+        env:
+          DAY: ${{ needs.guard.outputs.day }}
+          DIR: ${{ needs.guard.outputs.dir }}
+        run: ./scripts/check.sh "$DAY" --dir "$DIR" --docker
