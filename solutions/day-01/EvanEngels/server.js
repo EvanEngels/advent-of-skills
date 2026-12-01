@@ -1,7 +1,7 @@
 const http = require('node:http');
 
-const host = '127.0.0.1';
-const port = 3000;
+const host = process.env.HOST || '127.0.0.1';
+const port = Number(process.env.PORT) || 3000;
 
 const server = http.createServer((req, res) => {
 
