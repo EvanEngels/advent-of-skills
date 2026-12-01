@@ -2,6 +2,8 @@
 
 **24 jours, 24 compétences concrètes, codées à la main.**
 
+🎮 **[Le tableau de jeu en direct](https://advent-of-skills-site.vercel.app/)** : la carte des quêtes, les high scores et ta fiche héros.
+
 Aujourd'hui, tout le monde code avec l'IA. C'est très bien, mais certaines bases s'oublient : démarrer un serveur sans framework, écrire un Dockerfile, faire une requête SQL propre, lire un code HTTP, écrire trois lignes de Bash…
 
 Le principe : **un exercice court par jour, du 1er au 24 décembre**. Chacun donne un skill réel, que tu peux ensuite mettre sur ton CV ou ton profil LinkedIn. Pas besoin de 3 ans de Docker pour savoir faire un Dockerfile : quand tu l'as fait une fois pour de vrai, tu sais le refaire.
