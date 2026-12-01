@@ -25,6 +25,10 @@ Les fichiers attendus dans `solutions/day-XX/<ton-login>/` et le comportement ex
 
 - …
 
+## Besoin d'aide ?
+
+Pose ta question dans les [Discussions (Q&A)](https://github.com/EvanEngels/advent-of-skills/discussions/categories/q-a), avec « Jour XX » dans le titre et la sortie de `check.sh`.
+
 ## Ressources
 
 - Lien vers la doc officielle

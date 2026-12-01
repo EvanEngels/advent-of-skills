@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🙏 Je bloque sur une quête
+    url: https://github.com/EvanEngels/advent-of-skills/discussions/categories/q-a
+    about: Une question, un test qui ne passe pas, un énoncé pas clair ? Demande dans les Discussions (Q&A).
+  - name: 💡 Une idée de quête ou d'amélioration
+    url: https://github.com/EvanEngels/advent-of-skills/discussions/categories/ideas
+    about: Propose-la dans les Discussions (Ideas).

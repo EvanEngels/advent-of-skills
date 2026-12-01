@@ -53,6 +53,10 @@ curl -i "http://localhost:4000/api/hello?name=Ada"
 - Un arrêt propre sur `SIGTERM` (`server.close()`).
 - Un log d'une ligne par requête : méthode, chemin, statut, durée en ms.
 
+## Besoin d'aide ?
+
+Pose ta question dans les [Discussions (Q&A)](https://github.com/EvanEngels/advent-of-skills/discussions/categories/q-a), avec « Jour 1 » dans le titre et la sortie de `check.sh`.
+
 ## Ressources
 
 - [Doc Node.js — `http.createServer`](https://nodejs.org/api/http.html#httpcreateserveroptions-requestlistener)

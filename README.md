@@ -41,6 +41,12 @@ Tu préfères faire les exercices dans ton coin, sans PR ? C'est possible aussi,
 
 Le détail des règles est dans [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## 💬 Besoin d'aide ?
+
+- Tu bloques sur une quête ou un test ? Pose ta question dans les [Discussions (Q&A)](https://github.com/EvanEngels/advent-of-skills/discussions/categories/q-a).
+- Tu as trouvé un vrai bug dans une quête ? [Ouvre une issue](https://github.com/EvanEngels/advent-of-skills/issues/new/choose).
+- Pas de solution complète avant le lendemain : on s'entraide sans spoiler.
+
 ## 🎮 XP, rangs et badges
 
 | Difficulté | XP |
