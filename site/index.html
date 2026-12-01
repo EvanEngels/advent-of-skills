@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advent of Skills 2026</title>
+  <meta name="description" content="24 quêtes de code, une par jour du 1er au 24 décembre. Chaque quête réussie, c'est un skill concret pour ton CV. Codé à la main, sans IA.">
+  <meta property="og:title" content="Advent of Skills 2026">
+  <meta property="og:description" content="24 quêtes de code, une par jour. Codé à la main, sans IA. Rejoins le tableau des high scores.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#141a3a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pixelify+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <a class="brand" href="./">
+      <img src="favicon.svg" alt="" width="28" height="28">
+      <span>Advent of Skills <em>2026</em></span>
+    </a>
+    <p class="countdown" id="countdown" aria-live="off"></p>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">24 quêtes.<br>24 skills.<br>Codés à la main.</h1>
+      <p class="lede">Un exercice court par jour, du 1er au 24 décembre. Chaque quête réussie, c'est une compétence concrète que tu peux mettre sur ton CV. Sans IA pour écrire la solution : la doc officielle est ton seul grimoire.</p>
+      <p class="stats" id="stats"></p>
+    </section>
+
+    <section class="world" aria-labelledby="map-title">
+      <h2 id="map-title" class="sr-only">Carte des quêtes</h2>
+      <div class="map" id="map" role="group" aria-label="Les 24 quêtes">
+        <p class="state" id="map-state">Chargement de la carte…</p>
+      </div>
+      <div class="dialog" id="dialog" aria-live="polite" hidden></div>
+    </section>
+
+    <section class="hero-card" id="hero-card" aria-labelledby="hero-name" hidden></section>
+
+    <section class="scores" aria-labelledby="scores-title">
+      <h2 id="scores-title">High scores</h2>
+      <div id="scores"></div>
+    </section>
+
+    <section class="how" aria-labelledby="how-title">
+      <h2 id="how-title">Entrer dans la partie</h2>
+      <ol class="steps">
+        <li><strong>Forke le repo</strong> et lis l'énoncé de la quête du jour dans <code>days/</code>.</li>
+        <li><strong>Code ta solution</strong> dans <code>solutions/day-XX/ton-login/</code> et lance les tests en local.</li>
+        <li><strong>Ouvre une pull request.</strong> Une fois mergée, ton XP tombe et tu apparais dans les high scores.</li>
+      </ol>
+      <a class="btn" id="repo-link" href="https://github.com/EvanEngels/advent-of-skills">Ouvrir le repo sur GitHub</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Un projet open source d'<a href="https://github.com/EvanEngels">Evan Engels</a>. Ce tableau se met à jour à chaque solution mergée.</p>
+  </footer>
+</body>
+</html>

@@ -48,7 +48,7 @@ jobs:
       - run: node scripts/update-readme.mjs
       - name: Commit and push
         run: |
-          git add days README.md
+          git add days README.md site/data.json
           git diff --cached --quiet && { echo "Nothing to unlock."; exit 0; }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

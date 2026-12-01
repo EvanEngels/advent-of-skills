@@ -63,9 +63,20 @@ Le détail des règles est dans [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **Badges**
 
-- 🗓️ **Semaine 1/2/3** : tous les jours de la semaine réussis
-- 🌍 **Polyglotte** : 5 technos différentes réussies
-- 🎄 **Calendrier complet** : les 24 jours réussis
+| Badge | Comment l'obtenir |
+|---|---|
+| 🐣 Premier pas | Réussir une première quête |
+| 🥇 First Blood | Être le premier à avoir sa solution mergée sur un jour (+50 XP) |
+| ⏰ Lève-tôt | Réussir une quête le jour de sa sortie |
+| 🔥 Série de 3 / 5 / 10 | Réussir 3, 5 ou 10 quêtes d'affilée, chacune le jour de sa sortie |
+| 💪 Costaud | Réussir une quête ⭐⭐⭐ |
+| 🏁 Rattrapage | Réussir une quête après le jour de sa sortie : il n'est jamais trop tard |
+| 🌍 Polyglotte | Réussir 5 technos différentes |
+| 🎯 Touche-à-tout | Réussir 10 technos différentes |
+| 🗓️ Semaine 1 / 2 / 3 | Réussir tous les jours de la semaine (1-7, 8-14, 15-21) |
+| 🎄 Calendrier complet | Réussir les 24 jours |
+
+La date qui compte est celle du merge de ta PR, à l'heure de Paris.
 
 ## 🏆 Leaderboard
 
