@@ -142,9 +142,27 @@
       "tech": "Node.js",
       "level": 1,
       "xp": 100,
-      "solvers": [],
+      "solvers": [
+        "EvanEngels"
+      ],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-01"
     }
   ],
-  "players": []
+  "players": [
+    {
+      "login": "EvanEngels",
+      "xp": 150,
+      "days": [
+        1
+      ],
+      "firstBloods": 1,
+      "streak": 1,
+      "badges": [
+        "firststep",
+        "firstblood",
+        "earlybird"
+      ],
+      "rank": "Newbie"
+    }
+  ]
 }

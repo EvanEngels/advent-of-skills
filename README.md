@@ -89,7 +89,9 @@ La date qui compte est celle du merge de ta PR, à l'heure de Paris.
 ## 🏆 Leaderboard
 
 <!-- LEADERBOARD:START -->
-_Personne pour l’instant. Sois le premier à ouvrir une PR !_
+| # | Joueur | XP | Jours | Rang | Badges |
+|:-:|---|--:|:-:|---|---|
+| 🥇 | [@EvanEngels](https://github.com/EvanEngels) | 150 | 1 | 🌱 Newbie | 🐣 🥇 ⏰ |
 <!-- LEADERBOARD:END -->
 
 ## 📜 Licence
