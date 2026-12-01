@@ -1,0 +1,57 @@
+name: Unlock day
+
+on:
+  schedule:
+    # ~6:00 Paris time (UTC+1 in December). GitHub may delay scheduled runs by a few minutes.
+    - cron: '50 4 2-24 12 *'
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'Day to unlock (1-24). Empty = today, Paris time.'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: main-writer
+  cancel-in-progress: false
+
+jobs:
+  unlock:
+    # Forks have no CONTENT_REPO variable, so this never runs there.
+    if: vars.CONTENT_REPO != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Checkout private content repo (read-only deploy key)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.CONTENT_REPO }}
+          ssh-key: ${{ secrets.CONTENT_DEPLOY_KEY }}
+          path: _content
+          persist-credentials: false
+      - name: Copy the day
+        env:
+          INPUT_DAY: ${{ inputs.day }}
+        run: |
+          DAY="${INPUT_DAY:-$(TZ=Europe/Paris date +%-d)}"
+          echo "DAY=$DAY" >> "$GITHUB_ENV"
+          bash scripts/unlock-day.sh "$DAY" _content
+          rm -rf _content
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/update-readme.mjs
+      - name: Commit and push
+        run: |
+          git add days README.md
+          git diff --cached --quiet && { echo "Nothing to unlock."; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "🔓 Jour $(printf '%02d' "$DAY")"
+          git pull --rebase origin main
+          git push origin HEAD:main

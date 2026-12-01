@@ -1,0 +1,9 @@
+{
+  "day": 0,
+  "title": "Titre court de l'exercice",
+  "tech": "Techno",
+  "level": 1,
+  "image": "node:22-alpine",
+  "network": false,
+  "runner": "docker"
+}
