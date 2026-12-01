@@ -22,7 +22,7 @@ jobs:
       dir: ${{ steps.guard.outputs.dir }}
     steps:
       # Scripts and day definitions always come from the base branch, never from the PR.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           fetch-depth: 0
@@ -35,6 +35,7 @@ jobs:
         name: Check PR rules
         env:
           AUTHOR: ${{ github.event.pull_request.user.login }}
+          OWNER: ${{ github.repository_owner }}
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: bash scripts/guard-pr.sh
@@ -42,10 +43,11 @@ jobs:
   check:
     name: Tests du jour
     needs: guard
+    if: needs.guard.outputs.day != ''
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false

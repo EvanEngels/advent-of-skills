@@ -2,7 +2,7 @@
 # PR guard, run by CI from the base branch (never from the PR's own copy of this file).
 # Accepts the PR only if every change is inside solutions/day-XX/<author>/ for one unlocked day.
 #
-# Env: AUTHOR (PR author login), BASE_SHA, HEAD_SHA. Writes day= and dir= to $GITHUB_OUTPUT.
+# Env: AUTHOR (PR author login), OWNER (repo owner), BASE_SHA, HEAD_SHA. Writes day= and dir= to $GITHUB_OUTPUT.
 set -euo pipefail
 
 : "${AUTHOR:?}" "${BASE_SHA:?}" "${HEAD_SHA:?}"
@@ -14,6 +14,13 @@ fail() { echo "::error::$1"; exit 1; }
 
 CHANGED="$(git diff --name-only --no-renames "$BASE_SHA...$HEAD_SHA")"
 [ -n "$CHANGED" ] || fail "This PR changes no files."
+
+# Maintainer PRs (CI, scripts, docs) skip the solution rules, as long as they touch no solution.
+if [ -n "${OWNER:-}" ] && [ "$AUTHOR" = "$OWNER" ] && ! grep -q '^solutions/' <<< "$CHANGED"; then
+  echo "✅ Maintainer PR by $AUTHOR: solution checks skipped"
+  echo "day=" >> "${GITHUB_OUTPUT:-/dev/null}"
+  exit 0
+fi
 
 DAY=""
 while IFS= read -r path; do
