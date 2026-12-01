@@ -1,0 +1,36 @@
+name: 🐛 Bug dans une quête
+description: Un test faux, un énoncé contradictoire, un script de check qui plante.
+title: "Jour XX — "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Si tu bloques simplement sur l'exercice, demande plutôt dans les [Discussions (Q&A)](https://github.com/EvanEngels/advent-of-skills/discussions/categories/q-a).
+        **Pas de solution complète ici**, pour ne pas spoiler les autres.
+  - type: input
+    id: day
+    attributes:
+      label: Jour
+      placeholder: "3"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Le problème
+      description: Ce qui ne va pas, et ce que tu attendais à la place.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Sortie de ./scripts/check.sh
+      description: Colle la sortie complète de la commande.
+      render: shell
+  - type: input
+    id: env
+    attributes:
+      label: Environnement
+      description: OS, mode (docker ou native), version de la techno si utile.
+      placeholder: "macOS 15, native, Node 22.11"
