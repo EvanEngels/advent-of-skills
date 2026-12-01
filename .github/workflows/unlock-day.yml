@@ -24,11 +24,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
       - name: Checkout private content repo (read-only deploy key)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: ${{ vars.CONTENT_REPO }}
           ssh-key: ${{ secrets.CONTENT_DEPLOY_KEY }}
@@ -42,7 +42,7 @@ jobs:
           echo "DAY=$DAY" >> "$GITHUB_ENV"
           bash scripts/unlock-day.sh "$DAY" _content
           rm -rf _content
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - run: node scripts/update-readme.mjs
