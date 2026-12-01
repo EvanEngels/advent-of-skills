@@ -1,0 +1,150 @@
+{
+  "year": 2026,
+  "totalDays": 24,
+  "repo": "https://github.com/EvanEngels/advent-of-skills",
+  "xpByLevel": {
+    "1": 100,
+    "2": 150,
+    "3": 200
+  },
+  "firstBloodXp": 50,
+  "ranks": [
+    {
+      "min": 0,
+      "icon": "🌱",
+      "name": "Newbie"
+    },
+    {
+      "min": 300,
+      "icon": "🧑‍💻",
+      "name": "Junior"
+    },
+    {
+      "min": 800,
+      "icon": "🛠️",
+      "name": "Confirmé"
+    },
+    {
+      "min": 1500,
+      "icon": "🚀",
+      "name": "Senior"
+    },
+    {
+      "min": 2500,
+      "icon": "🧙",
+      "name": "Wizard"
+    }
+  ],
+  "badges": [
+    {
+      "id": "firststep",
+      "icon": "🐣",
+      "short": "🐣",
+      "name": "Premier pas",
+      "desc": "Une première quête réussie"
+    },
+    {
+      "id": "firstblood",
+      "icon": "🥇",
+      "short": "🥇",
+      "name": "First Blood",
+      "desc": "Première solution mergée d’un jour"
+    },
+    {
+      "id": "earlybird",
+      "icon": "⏰",
+      "short": "⏰",
+      "name": "Lève-tôt",
+      "desc": "Une quête réussie le jour de sa sortie"
+    },
+    {
+      "id": "streak3",
+      "icon": "🔥",
+      "short": "🔥3",
+      "name": "Série de 3",
+      "desc": "3 quêtes d’affilée, chacune réussie le jour de sa sortie"
+    },
+    {
+      "id": "streak5",
+      "icon": "🔥",
+      "short": "🔥5",
+      "name": "Série de 5",
+      "desc": "5 quêtes d’affilée, chacune réussie le jour de sa sortie"
+    },
+    {
+      "id": "streak10",
+      "icon": "🔥",
+      "short": "🔥10",
+      "name": "Série de 10",
+      "desc": "10 quêtes d’affilée, chacune réussie le jour de sa sortie"
+    },
+    {
+      "id": "hardcore",
+      "icon": "💪",
+      "short": "💪",
+      "name": "Costaud",
+      "desc": "Une quête de difficulté ★★★ réussie"
+    },
+    {
+      "id": "catchup",
+      "icon": "🏁",
+      "short": "🏁",
+      "name": "Rattrapage",
+      "desc": "Une quête réussie après le jour de sa sortie"
+    },
+    {
+      "id": "polyglot",
+      "icon": "🌍",
+      "short": "🌍",
+      "name": "Polyglotte",
+      "desc": "5 technos différentes réussies"
+    },
+    {
+      "id": "allrounder",
+      "icon": "🎯",
+      "short": "🎯",
+      "name": "Touche-à-tout",
+      "desc": "10 technos différentes réussies"
+    },
+    {
+      "id": "week1",
+      "icon": "🗓️",
+      "short": "🗓️1",
+      "name": "Semaine 1",
+      "desc": "Jours 1 à 7 réussis"
+    },
+    {
+      "id": "week2",
+      "icon": "🗓️",
+      "short": "🗓️2",
+      "name": "Semaine 2",
+      "desc": "Jours 8 à 14 réussis"
+    },
+    {
+      "id": "week3",
+      "icon": "🗓️",
+      "short": "🗓️3",
+      "name": "Semaine 3",
+      "desc": "Jours 15 à 21 réussis"
+    },
+    {
+      "id": "complete",
+      "icon": "🎄",
+      "short": "🎄",
+      "name": "Calendrier complet",
+      "desc": "Les 24 jours réussis"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "title": "Un serveur HTTP sans framework",
+      "tech": "Node.js",
+      "level": 1,
+      "xp": 100,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-01"
+    }
+  ],
+  "players": []
+}
