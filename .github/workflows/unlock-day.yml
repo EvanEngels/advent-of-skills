@@ -2,12 +2,18 @@ name: Unlock day
 
 on:
   schedule:
-    # ~6:00 Paris time (UTC+1 in December). GitHub may delay scheduled runs by a few minutes.
-    - cron: '50 4 2-24 12 *'
+    # GitHub delays scheduled runs and sometimes drops them (none fired on Dec 2), so several runs
+    # follow the first one. Each run unlocks every past day still missing, so any of them is enough;
+    # the others find nothing to do. Times are UTC: 5:50, 6:20, 7:10, 9:00 and 13:00 in Paris.
+    - cron: '50 4 1-24 12 *'
+    - cron: '20 5 1-24 12 *'
+    - cron: '10 6 1-24 12 *'
+    - cron: '0 8 1-24 12 *'
+    - cron: '0 12 1-24 12 *'
   workflow_dispatch:
     inputs:
       day:
-        description: 'Day to unlock (1-24). Empty = today, Paris time.'
+        description: 'Day to unlock (1-24). Empty = every day up to today, Paris time.'
         required: false
 
 permissions:
@@ -34,24 +40,44 @@ jobs:
           ssh-key: ${{ secrets.CONTENT_DEPLOY_KEY }}
           path: _content
           persist-credentials: false
-      - name: Copy the day
+      - name: Copy the missing days
         env:
           INPUT_DAY: ${{ inputs.day }}
         run: |
-          DAY="${INPUT_DAY:-$(TZ=Europe/Paris date +%-d)}"
-          echo "DAY=$DAY" >> "$GITHUB_ENV"
-          bash scripts/unlock-day.sh "$DAY" _content
+          if [ -n "$INPUT_DAY" ]; then
+            DAYS="$INPUT_DAY"
+          else
+            # Catch-up: every day from 1 to today (Paris time) that isn't in days/ yet.
+            TODAY="$(TZ=Europe/Paris date +%-d)"
+            [ "$(TZ=Europe/Paris date +%-m)" = 12 ] || { echo "Not December."; exit 0; }
+            [ "$TODAY" -le 24 ] || TODAY=24
+            DAYS="$(seq 1 "$TODAY")"
+          fi
+          FAILED=""
+          for d in $DAYS; do bash scripts/unlock-day.sh "$d" _content || FAILED="$FAILED $d"; done
           rm -rf _content
+          echo "FAILED=$FAILED" >> "$GITHUB_ENV"
       - uses: actions/setup-node@v5
         with:
           node-version: 22
       - run: node scripts/update-readme.mjs
       - name: Commit and push
         run: |
+          NEW="$(git status --porcelain --untracked-files=all days | sed -n 's#^?? days/day-\([0-9][0-9]\)/.*#\1#p' | sort -u | tr '\n' ' ' | sed 's/ $//')"
           git add days README.md site/data.json
-          git diff --cached --quiet && { echo "Nothing to unlock."; exit 0; }
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "🔓 Jour $(printf '%02d' "$DAY")"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          if git diff --cached --quiet; then
+            echo "Nothing to unlock."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            MSG="${NEW:+🔓 Jour ${NEW// /, }}"
+            git commit -m "${MSG:-chore: refresh the board}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      # A day missing from the content repo fails the run, so GitHub emails the maintainer.
+      - name: Report days that could not be unlocked
+        if: env.FAILED != ''
+        run: |
+          echo "::error::Day(s)${FAILED} not found in the content repo."
+          exit 1
