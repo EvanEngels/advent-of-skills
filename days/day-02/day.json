@@ -1,0 +1,9 @@
+{
+  "day": 2,
+  "title": "Dockeriser un serveur Node.js",
+  "tech": "Docker",
+  "level": 2,
+  "image": "node:22-alpine",
+  "network": true,
+  "runner": "host"
+}
