@@ -154,7 +154,9 @@
       "tech": "Docker",
       "level": 2,
       "xp": 150,
-      "solvers": [],
+      "solvers": [
+        "EvanEngels"
+      ],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-02"
     },
     {
@@ -170,18 +172,20 @@
   "players": [
     {
       "login": "EvanEngels",
-      "xp": 150,
+      "xp": 350,
       "days": [
-        1
+        1,
+        2
       ],
-      "firstBloods": 1,
+      "firstBloods": 2,
       "streak": 1,
       "badges": [
         "firststep",
         "firstblood",
-        "earlybird"
+        "earlybird",
+        "catchup"
       ],
-      "rank": "Newbie"
+      "rank": "Junior"
     },
     {
       "login": "MathisZUCCHERO",

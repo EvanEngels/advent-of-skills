@@ -91,7 +91,7 @@ La date qui compte est celle du merge de ta PR, à l'heure de Paris.
 <!-- LEADERBOARD:START -->
 | # | Joueur | XP | Jours | Rang | Badges |
 |:-:|---|--:|:-:|---|---|
-| 🥇 | [@EvanEngels](https://github.com/EvanEngels) | 150 | 1 | 🌱 Newbie | 🐣 🥇 ⏰ |
+| 🥇 | [@EvanEngels](https://github.com/EvanEngels) | 350 | 2 | 🧑‍💻 Junior | 🐣 🥇×2 ⏰ 🏁 |
 | 🥈 | [@MathisZUCCHERO](https://github.com/MathisZUCCHERO) | 100 | 1 | 🌱 Newbie | 🐣 🏁 |
 <!-- LEADERBOARD:END -->
 
