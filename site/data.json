@@ -156,6 +156,15 @@
       "xp": 150,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-02"
+    },
+    {
+      "day": 3,
+      "title": "Le SQL du leaderboard",
+      "tech": "SQL",
+      "level": 2,
+      "xp": 150,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-03"
     }
   ],
   "players": [

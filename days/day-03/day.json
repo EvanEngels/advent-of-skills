@@ -1,0 +1,9 @@
+{
+  "day": 3,
+  "title": "Le SQL du leaderboard",
+  "tech": "SQL",
+  "level": 2,
+  "image": "python:3.13-alpine",
+  "network": false,
+  "runner": "docker"
+}
