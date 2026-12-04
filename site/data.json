@@ -167,6 +167,15 @@
       "xp": 150,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-03"
+    },
+    {
+      "day": 4,
+      "title": "Un wc de Noël en Go",
+      "tech": "Go",
+      "level": 1,
+      "xp": 100,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-04"
     }
   ],
   "players": [
