@@ -176,6 +176,15 @@
       "xp": 100,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-04"
+    },
+    {
+      "day": 5,
+      "title": "La neige qui tombe",
+      "tech": "Python",
+      "level": 2,
+      "xp": 150,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-05"
     }
   ],
   "players": [

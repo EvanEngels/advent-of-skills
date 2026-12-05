@@ -1,0 +1,9 @@
+{
+  "day": 5,
+  "title": "La neige qui tombe",
+  "tech": "Python",
+  "level": 2,
+  "image": "python:3.13-alpine",
+  "network": false,
+  "runner": "docker"
+}
