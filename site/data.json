@@ -185,6 +185,15 @@
       "xp": 150,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-05"
+    },
+    {
+      "day": 6,
+      "title": "Le message codé des lutins",
+      "tech": "Rust",
+      "level": 2,
+      "xp": 150,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-06"
     }
   ],
   "players": [

@@ -1,0 +1,9 @@
+{
+  "day": 6,
+  "title": "Le message codé des lutins",
+  "tech": "Rust",
+  "level": 2,
+  "image": "rust:1.100-alpine",
+  "network": false,
+  "runner": "docker"
+}
