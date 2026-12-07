@@ -1,0 +1,9 @@
+{
+  "day": 7,
+  "title": "Le tri des lettres au Père Noël",
+  "tech": "Bash",
+  "level": 1,
+  "image": "python:3.13-slim",
+  "network": false,
+  "runner": "docker"
+}

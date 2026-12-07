@@ -1,0 +1,22 @@
+# Lettres reçues à l'atelier, semaine du 1er décembre
+# Format : prénom;ville;cadeau
+Léa;Paris;vélo
+Hugo;Lyon;lego
+Inès;Le Mans;train électrique
+Noé;Paris;lego
+Chloé;Nice;puzzle
+Lucas;Lille;console
+
+# Lettres arrivées en retard
+Jade;Cormeilles-en-Parisis;luge
+Louis;Lyon;jeu de société
+Zoé;Saint-Étienne;lego
+Adam;Paris;livre
+#Gabriel;Paris;trottinette  (lettre annulée : Gabriel a changé d'avis)
+Emma;Bordeaux;vélo
+Lina;Nice;peluche
+Léa;Paris;poupée
+Raphaël;Le Mans;console
+Manon;Lille;lego
+Arthur;Lyon;vélo
+Nina;Paris;jeu de société

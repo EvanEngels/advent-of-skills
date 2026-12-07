@@ -194,6 +194,15 @@
       "xp": 150,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-06"
+    },
+    {
+      "day": 7,
+      "title": "Le tri des lettres au Père Noël",
+      "tech": "Bash",
+      "level": 1,
+      "xp": 100,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-07"
     }
   ],
   "players": [
