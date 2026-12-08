@@ -203,6 +203,15 @@
       "xp": 100,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-07"
+    },
+    {
+      "day": 8,
+      "title": "Les commandes de l'atelier",
+      "tech": "TypeScript",
+      "level": 2,
+      "xp": 150,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-08"
     }
   ],
   "players": [

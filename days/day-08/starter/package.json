@@ -1,0 +1,12 @@
+{
+  "name": "commandes-atelier",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc",
+    "essai": "node essai.ts"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}

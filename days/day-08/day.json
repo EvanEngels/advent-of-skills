@@ -1,0 +1,9 @@
+{
+  "day": 8,
+  "title": "Les commandes de l'atelier",
+  "tech": "TypeScript",
+  "level": 2,
+  "image": "node:22-alpine",
+  "network": true,
+  "runner": "docker"
+}
