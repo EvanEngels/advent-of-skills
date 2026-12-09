@@ -1,0 +1,9 @@
+{
+  "day": 9,
+  "title": "Le tri postal du Pôle Nord",
+  "tech": "Regex",
+  "level": 1,
+  "image": "node:22-alpine",
+  "network": false,
+  "runner": "docker"
+}
