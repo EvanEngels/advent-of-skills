@@ -1,0 +1,9 @@
+{
+  "day": 10,
+  "title": "Le GPS du traîneau",
+  "tech": "Java",
+  "level": 3,
+  "image": "eclipse-temurin:25-jdk-alpine",
+  "network": false,
+  "runner": "docker"
+}

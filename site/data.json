@@ -221,6 +221,15 @@
       "xp": 100,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-09"
+    },
+    {
+      "day": 10,
+      "title": "Le GPS du traîneau",
+      "tech": "Java",
+      "level": 3,
+      "xp": 200,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-10"
     }
   ],
   "players": [

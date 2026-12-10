@@ -1,0 +1,25 @@
+# La carte du traîneau : une route par ligne, « village village distance en mètres ».
+# Les routes sont à double sens.
+
+Pôle_Nord     Laponie       300000
+Pôle_Nord     Groenland     200000
+Groenland     Islande       400000
+Laponie       Islande       900000
+Laponie       Norvège       150000
+Norvège       Islande      1000000
+Islande       Irlande       900000
+Norvège       Écosse        800000
+Écosse        Irlande       300000
+Irlande       Bretagne      500000
+Écosse        Bretagne     1100000
+Bretagne      Paris         450000
+Norvège       Danemark      600000
+Danemark      Paris        1000000
+
+# Le raccourci des lutins : passer par l'entrepôt est plus court que la route directe.
+Pôle_Nord     Atelier        10000
+Pôle_Nord     Entrepôt        1000
+Entrepôt      Atelier         1000
+
+# Une île que le traîneau ne peut pas atteindre.
+Île_Perdue    Phare           3000
