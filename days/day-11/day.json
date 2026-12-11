@@ -1,0 +1,9 @@
+{
+  "day": 11,
+  "title": "La page de l'atelier",
+  "tech": "HTML",
+  "level": 1,
+  "image": "python:3.13-alpine",
+  "network": false,
+  "runner": "docker"
+}

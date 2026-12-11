@@ -1,0 +1,45 @@
+/* Jour 11 — le style de la page. Tu n'as pas besoin de le modifier : les tests ne regardent que le HTML. */
+:root {
+  --rouge: #b3261e;
+  --vert: #1f5f3a;
+  --creme: #fff8ee;
+  --encre: #2b1d14;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--creme);
+  color: var(--encre);
+  line-height: 1.5;
+}
+header, .entete {
+  background: var(--rouge);
+  color: #fff;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+header img, .entete img { width: 72px; height: 72px; }
+h1, .titre { font-size: 2rem; margin: 0.5rem 0 0; }
+nav a, .menu a { color: #fff; margin: 0 0.5rem; }
+main, .contenu { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+h2, .sous-titre { color: var(--vert); font-size: 1.4rem; margin-top: 2rem; }
+h3 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+form, .formulaire { display: grid; gap: 0.9rem; margin-top: 1rem; }
+label { font-weight: bold; }
+input, select, textarea { font: inherit; padding: 0.5rem; width: 100%; border: 2px solid #c9b8a6; border-radius: 6px; }
+input[type="checkbox"] { width: auto; }
+.case { display: flex; gap: 0.5rem; align-items: center; }
+button, .bouton {
+  font: inherit;
+  font-weight: bold;
+  background: var(--vert);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 0.75rem 1.25rem;
+  cursor: pointer;
+  justify-self: start;
+}
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+footer, .pied { text-align: center; padding: 2rem 1rem; color: #6b5a4c; }

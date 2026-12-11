@@ -1,0 +1,45 @@
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Codé par Lutin Pressé, le 23 décembre à 23 h 58. « Ça marche, ça s'affiche, on ne touche plus. » -->
+  <div class="entete">
+    <img src="sapin.svg">
+    <div class="titre">Écrire au Père Noël</div>
+    <div class="menu">
+      <a href="#lettre">Écrire ma lettre</a>
+      <a href="#questions">Questions fréquentes</a>
+    </div>
+  </div>
+
+  <div class="contenu">
+    <div id="lettre">
+      <h3 class="sous-titre">Ma lettre</h3>
+      <p>Les lutins lisent toutes les lettres avant le 24 décembre. Remplis le formulaire, ils s'occupent du reste.
+
+      <div class="formulaire">
+        <input name="prenom" placeholder="Ton prénom">
+        <input name="age" placeholder="Ton âge">
+        <input name="email" placeholder="L'e-mail d'un parent">
+        <input name="cadeau" placeholder="Le cadeau que tu voudrais (Lego, vélo, livre ou luge)">
+        <div class="case"><input type="checkbox" name="sage"> J'ai été sage cette année</div>
+        <div class="bouton" onclick="alert('Lettre envoyée !')">Envoyer ma lettre</div>
+      </div>
+    </div>
+
+    <div id="questions">
+      <h3 class="sous-titre">Questions fréquentes</h3>
+      <b>Quand ma lettre arrive-t-elle ?</b>
+      <p>Tout de suite : le traîneau postal passe toutes les heures.</p>
+      <b>Et si je change d'avis ?</b>
+      <p>Écris une nouvelle lettre, les lutins gardent la dernière. Pour tout savoir, <a href="https://github.com/EvanEngels/advent-of-skills">clique ici</a>.</p>
+    </div>
+  </div>
+
+  <div class="pied">
+    <p>Un exercice de l'Advent of Skills, codé à la main.
+  </div>
+</body>
+</html>
