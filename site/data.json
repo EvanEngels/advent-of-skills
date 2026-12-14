@@ -257,6 +257,15 @@
       "xp": 100,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-13"
+    },
+    {
+      "day": 14,
+      "title": "La calculette du Père Noël",
+      "tech": "Python",
+      "level": 2,
+      "xp": 150,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-14"
     }
   ],
   "players": [
