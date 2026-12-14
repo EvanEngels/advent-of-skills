@@ -1,0 +1,9 @@
+{
+  "day": 12,
+  "title": "Qui a cassé le jouet ?",
+  "tech": "Git",
+  "level": 2,
+  "image": "python:3.13",
+  "network": false,
+  "runner": "docker"
+}

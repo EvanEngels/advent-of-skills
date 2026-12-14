@@ -239,6 +239,15 @@
       "xp": 100,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-11"
+    },
+    {
+      "day": 12,
+      "title": "Qui a cassé le jouet ?",
+      "tech": "Git",
+      "level": 2,
+      "xp": 150,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-12"
     }
   ],
   "players": [
