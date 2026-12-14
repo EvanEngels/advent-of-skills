@@ -1,0 +1,9 @@
+{
+  "day": 13,
+  "title": "Les tests du lutin",
+  "tech": "JavaScript",
+  "level": 1,
+  "image": "node:22-alpine",
+  "network": false,
+  "runner": "docker"
+}
