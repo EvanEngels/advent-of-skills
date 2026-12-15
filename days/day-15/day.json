@@ -1,0 +1,9 @@
+{
+  "day": 15,
+  "title": "L'usine des lutins",
+  "tech": "Go",
+  "level": 2,
+  "image": "golang:1.27",
+  "network": false,
+  "runner": "docker"
+}

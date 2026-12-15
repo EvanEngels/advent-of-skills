@@ -266,6 +266,15 @@
       "xp": 150,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-14"
+    },
+    {
+      "day": 15,
+      "title": "L'usine des lutins",
+      "tech": "Go",
+      "level": 2,
+      "xp": 150,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-15"
     }
   ],
   "players": [
