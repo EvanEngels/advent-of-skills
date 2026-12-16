@@ -1,0 +1,9 @@
+{
+  "day": 16,
+  "title": "L'inventaire de l'atelier",
+  "tech": "C",
+  "level": 3,
+  "image": "gcc:14",
+  "network": false,
+  "runner": "docker"
+}

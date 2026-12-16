@@ -21,7 +21,7 @@ Le principe : **un exercice court par jour, du 1er au 24 décembre**. Chacun don
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | [**01**<br>Node.js<br>⭐](days/day-01) | [**02**<br>Docker<br>⭐⭐](days/day-02) | [**03**<br>SQL<br>⭐⭐](days/day-03) | [**04**<br>Go<br>⭐](days/day-04) | [**05**<br>Python<br>⭐⭐](days/day-05) | [**06**<br>Rust<br>⭐⭐](days/day-06) |
 | [**07**<br>Bash<br>⭐](days/day-07) | [**08**<br>TypeScript<br>⭐⭐](days/day-08) | [**09**<br>Regex<br>⭐](days/day-09) | [**10**<br>Java<br>⭐⭐⭐](days/day-10) | [**11**<br>HTML<br>⭐](days/day-11) | [**12**<br>Git<br>⭐⭐](days/day-12) |
-| [**13**<br>JavaScript<br>⭐](days/day-13) | [**14**<br>Python<br>⭐⭐](days/day-14) | [**15**<br>Go<br>⭐⭐](days/day-15) | 🔒<br>**16** | 🔒<br>**17** | 🔒<br>**18** |
+| [**13**<br>JavaScript<br>⭐](days/day-13) | [**14**<br>Python<br>⭐⭐](days/day-14) | [**15**<br>Go<br>⭐⭐](days/day-15) | [**16**<br>C<br>⭐⭐⭐](days/day-16) | 🔒<br>**17** | 🔒<br>**18** |
 | 🔒<br>**19** | 🔒<br>**20** | 🔒<br>**21** | 🔒<br>**22** | 🔒<br>**23** | 🔒<br>**24** |
 <!-- CALENDAR:END -->
 

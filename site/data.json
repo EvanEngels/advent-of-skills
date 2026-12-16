@@ -275,6 +275,15 @@
       "xp": 150,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-15"
+    },
+    {
+      "day": 16,
+      "title": "L'inventaire de l'atelier",
+      "tech": "C",
+      "level": 3,
+      "xp": 200,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-16"
     }
   ],
   "players": [
