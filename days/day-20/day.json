@@ -1,0 +1,9 @@
+{
+  "day": 20,
+  "title": "L'API de l'atelier",
+  "tech": "Node.js",
+  "level": 2,
+  "image": "node:22-alpine",
+  "network": false,
+  "runner": "docker"
+}

@@ -311,6 +311,15 @@
       "xp": 150,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-19"
+    },
+    {
+      "day": 20,
+      "title": "L'API de l'atelier",
+      "tech": "Node.js",
+      "level": 2,
+      "xp": 150,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-20"
     }
   ],
   "players": [
