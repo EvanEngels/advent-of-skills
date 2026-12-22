@@ -1,0 +1,9 @@
+{
+  "day": 18,
+  "title": "Le livre d'or piégé",
+  "tech": "PHP",
+  "level": 2,
+  "image": "php:8.4-cli-alpine",
+  "network": false,
+  "runner": "docker"
+}
