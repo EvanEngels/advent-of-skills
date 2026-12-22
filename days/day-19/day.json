@@ -1,0 +1,9 @@
+{
+  "day": 19,
+  "title": "Le planning des livraisons",
+  "tech": "C#",
+  "level": 2,
+  "image": "mcr.microsoft.com/dotnet/sdk:10.0",
+  "network": false,
+  "runner": "docker"
+}

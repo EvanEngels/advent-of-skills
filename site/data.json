@@ -302,6 +302,15 @@
       "xp": 150,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-18"
+    },
+    {
+      "day": 19,
+      "title": "Le planning des livraisons",
+      "tech": "C#",
+      "level": 2,
+      "xp": 150,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-19"
     }
   ],
   "players": [
