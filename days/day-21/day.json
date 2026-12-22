@@ -1,0 +1,9 @@
+{
+  "day": 21,
+  "title": "Le plan de fabrication",
+  "tech": "Swift",
+  "level": 3,
+  "image": "swift:6.2",
+  "network": false,
+  "runner": "docker"
+}

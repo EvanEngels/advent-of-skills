@@ -320,6 +320,15 @@
       "xp": 150,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-20"
+    },
+    {
+      "day": 21,
+      "title": "Le plan de fabrication",
+      "tech": "Swift",
+      "level": 3,
+      "xp": 200,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-21"
     }
   ],
   "players": [
