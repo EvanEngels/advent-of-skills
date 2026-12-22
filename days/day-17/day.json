@@ -1,0 +1,9 @@
+{
+  "day": 17,
+  "title": "Le carnet des rennes",
+  "tech": "Ruby",
+  "level": 1,
+  "image": "ruby:3.4-alpine",
+  "network": false,
+  "runner": "docker"
+}

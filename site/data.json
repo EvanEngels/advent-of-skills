@@ -284,6 +284,15 @@
       "xp": 200,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-16"
+    },
+    {
+      "day": 17,
+      "title": "Le carnet des rennes",
+      "tech": "Ruby",
+      "level": 1,
+      "xp": 100,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-17"
     }
   ],
   "players": [
