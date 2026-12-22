@@ -329,6 +329,15 @@
       "xp": 200,
       "solvers": [],
       "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-21"
+    },
+    {
+      "day": 22,
+      "title": "La chaîne de montage",
+      "tech": "Make",
+      "level": 1,
+      "xp": 100,
+      "solvers": [],
+      "url": "https://github.com/EvanEngels/advent-of-skills/tree/main/days/day-22"
     }
   ],
   "players": [

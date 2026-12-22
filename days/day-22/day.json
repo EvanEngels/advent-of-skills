@@ -1,0 +1,9 @@
+{
+  "day": 22,
+  "title": "La chaîne de montage",
+  "tech": "Make",
+  "level": 1,
+  "image": "gcc:14",
+  "network": false,
+  "runner": "docker"
+}
