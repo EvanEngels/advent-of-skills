@@ -1,0 +1,9 @@
+{
+  "day": 23,
+  "title": "La mémoire du Père Noël",
+  "tech": "Rust",
+  "level": 3,
+  "image": "rust:1.100-alpine",
+  "network": false,
+  "runner": "docker"
+}
